@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="420" viewBox="0 0 980 420" role="img" aria-labelledby="title desc">
+  <title id="title">Diagrama ER do controle financeiro</title>
+  <desc id="desc">Categoria possui muitos lancamentos. Lancamento possui chave estrangeira categoria_id para Categoria id.</desc>
+  <rect width="980" height="420" fill="#f7faf9"/>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#334155"/>
+    </marker>
+  </defs>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#0f172a">
+    <rect x="80" y="80" width="300" height="230" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+    <rect x="80" y="80" width="300" height="58" rx="8" fill="#0f766e"/>
+    <text x="230" y="117" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">Categoria</text>
+    <text x="110" y="172" font-size="20" font-weight="700">PK</text>
+    <text x="160" y="172" font-size="20">id</text>
+    <line x1="105" y1="190" x2="355" y2="190" stroke="#cbd5e1"/>
+    <text x="160" y="224" font-size="20">nome</text>
+    <line x1="105" y1="242" x2="355" y2="242" stroke="#cbd5e1"/>
+    <text x="160" y="276" font-size="20">cor</text>
+
+    <rect x="600" y="55" width="300" height="280" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="3"/>
+    <rect x="600" y="55" width="300" height="58" rx="8" fill="#2563eb"/>
+    <text x="750" y="92" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">Lancamento</text>
+    <text x="630" y="147" font-size="20" font-weight="700">PK</text>
+    <text x="680" y="147" font-size="20">id</text>
+    <line x1="625" y1="165" x2="875" y2="165" stroke="#cbd5e1"/>
+    <text x="680" y="199" font-size="20">descricao</text>
+    <line x1="625" y1="217" x2="875" y2="217" stroke="#cbd5e1"/>
+    <text x="680" y="251" font-size="20">valor</text>
+    <line x1="625" y1="269" x2="875" y2="269" stroke="#cbd5e1"/>
+    <text x="680" y="303" font-size="20">tipo, data</text>
+    <line x1="625" y1="321" x2="875" y2="321" stroke="#cbd5e1"/>
+    <text x="630" y="353" font-size="20" font-weight="700">FK</text>
+    <text x="680" y="353" font-size="20">categoria_id</text>
+
+    <line x1="380" y1="195" x2="600" y2="195" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+    <text x="418" y="182" font-size="22" font-weight="700">1</text>
+    <text x="552" y="182" font-size="22" font-weight="700">N</text>
+    <text x="490" y="228" text-anchor="middle" font-size="18">possui</text>
+    <text x="490" y="258" text-anchor="middle" font-size="16">Lancamento.categoria_id -> Categoria.id</text>
+  </g>
+</svg>
